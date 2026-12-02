@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-01T17:17:56.673Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T22:39:43.719Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-02",
-  "lastCheckedAt": "2026-12-01T17:17:56.673Z",
+  "checkedDate": "2026-12-03",
+  "lastCheckedAt": "2026-12-02T22:39:43.719Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-01T17:17:56.673Z",
+  "contentUpdatedAt": "2026-12-02T22:39:43.719Z",
   "status": "updated",
-  "fingerprint": "e279fc4134061692c01c5e0eb1aaae41adc46d50d4eade8dc8080a4ed154966f",
-  "newItems": 12,
+  "fingerprint": "c94afee1dc19ef0f6aaf4392e60498d61012850fafb66cd1b8417fd25333447e",
+  "newItems": 6,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -434,6 +434,12 @@
     "美国黑色星期五ai导购升温引流翻倍ai代为支付仍未普及",
     "智能体支付来了银行为何踟蹰不前",
     "黑色星期五ai智能体在stripelink上创下购物纪录",
-    "stripeai购物创下黑色星期五纪录"
+    "stripeai购物创下黑色星期五纪录",
+    "niqandsimilarweblaunchagenticcommercemeasurementlinkingaiproductrecommendationstoonlinesales",
+    "mastercardandkrungthaibanktestaccountpaymentsforaiagents",
+    "losangeleshasfallenagenticcommercedebatenvidiacookingagainjamesbondsantaclaustbpn",
+    "niqglobalintelligencelaunchesagenticcommercemeasurement",
+    "mastercardkrungthaibankexpandagenticcommercewithrealtimebankpayments",
+    "蚂蚁国际与visamastercard合作制定ai智能体支付标准"
   ]
 }
