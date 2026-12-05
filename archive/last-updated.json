@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T01:57:10.857Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:57:48.130Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-04",
-  "lastCheckedAt": "2026-12-04T01:57:10.857Z",
+  "checkedDate": "2026-12-05",
+  "lastCheckedAt": "2026-12-05T08:57:48.130Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-04T01:57:10.857Z",
+  "contentUpdatedAt": "2026-12-05T08:57:48.130Z",
   "status": "updated",
-  "fingerprint": "bda3a689284364699a85f0cb61e3ce04a6d1caeaeae16dac582350705a309f14",
-  "newItems": 10,
+  "fingerprint": "6d9db34b9d68c1061b4c197d3bd43013a5bf8f70308bfa526b8b869415f61190",
+  "newItems": 7,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -450,6 +450,13 @@
     "aws推出agentcore支付apistripepaypal等可接入ai购物智能体",
     "微信支付智能体支付用户服务协议更名为ai专属卡服务协议",
     "帮忙挑衣服甚至完成支付流程ai助手助力购物",
-    "stripe再收购一家ai初创公司archastro"
+    "stripe再收购一家ai初创公司archastro",
+    "embracingtheagenticcommercegrowthcurvestartingwithconsumerworldmodel",
+    "aiagentsandagenticcommercedrivecryptoutilitydespitemarketvolatility",
+    "shopifysbfcm2026agenticcommercecrossestherevenuethreshold",
+    "jamaicanbusinessesurgedtoembraceagenticcommerce",
+    "howjpmorganistryingtokeepagenticpaymentsonpointoccgivesbanksgreenlighttoinvestinfintechsviavcsandmoreinbankershours",
+    "niqandsimilarweblaunchagenticcommercemeasurementconnectingaiproductrecommendationswithonlinesalesinsights",
+    "浏览器里的ai助手找房源支付报税样样在行ai你用到什么程度了"
   ]
 }
