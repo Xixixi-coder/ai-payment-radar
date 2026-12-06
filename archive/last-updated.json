@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T08:57:48.130Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T08:46:50.130Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-05",
-  "lastCheckedAt": "2026-12-05T08:57:48.130Z",
+  "checkedDate": "2026-12-06",
+  "lastCheckedAt": "2026-12-06T08:46:50.130Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-05T08:57:48.130Z",
+  "contentUpdatedAt": "2026-12-06T08:46:50.130Z",
   "status": "updated",
-  "fingerprint": "6d9db34b9d68c1061b4c197d3bd43013a5bf8f70308bfa526b8b869415f61190",
-  "newItems": 7,
+  "fingerprint": "c37019d1ba7f7640a6938352ae1ac02dccb2d5defb608f857df9ee800e09b2e9",
+  "newItems": 6,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -457,6 +457,12 @@
     "jamaicanbusinessesurgedtoembraceagenticcommerce",
     "howjpmorganistryingtokeepagenticpaymentsonpointoccgivesbanksgreenlighttoinvestinfintechsviavcsandmoreinbankershours",
     "niqandsimilarweblaunchagenticcommercemeasurementconnectingaiproductrecommendationswithonlinesalesinsights",
-    "浏览器里的ai助手找房源支付报税样样在行ai你用到什么程度了"
+    "浏览器里的ai助手找房源支付报税样样在行ai你用到什么程度了",
+    "微信支付ai专属卡服务协议来了",
+    "从aws到银行再到区块链agent究竟该用什么支付",
+    "用人工智能代理购买商品或支付账单专家称应先提升消费者素养",
+    "payforgoodsorbillswithanaiagentimproveconsumerliteracyfirstsayexperts",
+    "visacfotrustistheunlockforagenticcommercethestockisalreadyup23thisyear",
+    "xusagesurges40asaibuildoutandagenticcommerceaccelerate"
   ]
 }
