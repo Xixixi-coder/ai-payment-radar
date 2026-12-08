@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T09:44:43.093Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T11:48:56.386Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-07",
-  "lastCheckedAt": "2026-12-07T09:44:43.093Z",
+  "checkedDate": "2026-12-08",
+  "lastCheckedAt": "2026-12-08T11:48:56.386Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-07T09:44:43.093Z",
+  "contentUpdatedAt": "2026-12-08T11:48:56.386Z",
   "status": "updated",
-  "fingerprint": "be4e15912cd366fd68516b0bc120e5a026687d82c7d338fee057696fdf85867f",
-  "newItems": 7,
+  "fingerprint": "4f54ebef751c4cf4771a3b0983ffe8a71e972c56d9b13689b3780cb0d4256de1",
+  "newItems": 12,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -470,6 +470,18 @@
     "cryptocurrenciessettoplaykeyroleinaiagenticpaymentsopenaiexecutivesays",
     "央行副行长陆磊谈智能体支付责任边界不可模糊将发布自律公约统筹协议和标准",
     "1agenticpaymentsinfrastructuremastercard",
-    "生态开放的智能体支付推荐开放框架选型的核心维度解析"
+    "生态开放的智能体支付推荐开放框架选型的核心维度解析",
+    "gocardlesshellobillbringagenticpaymentstoukbills",
+    "摩根大通正与多家人工智能企业洽谈接入个人智能代理实现信用卡支付",
+    "visaexploresagenticcommercestablecoinpartnershipsinthephilippines",
+    "visaintalkswithbanksregulatorsonagenticcommercestablecoins",
+    "paymentsbodyurgesfirmstoprepareforagenticcommerce",
+    "onlyoneinfiveconsumersopentoaishoppingwouldletanagentpurchaseindependentlythepaymentsassociationreporthighlights",
+    "摩根大通正与ai公司洽谈拟将大通卡接入智能体支付",
+    "gocardlessandhellobilllaunchuksfirstconsumeragenticpaymentsforhouseholdbills",
+    "小摩jpmus加速布局ai智能体支付传正与多家ai巨头洽谈信用卡整合全球市场财经",
+    "摩根大通据悉与ai公司洽谈将个人智能体接入银行卡支付",
+    "jpmorganchase拟打通ai代理与chase信用卡直接支付",
+    "ai代理参与盗取737793张支付卡港台发卡行也在名单上"
   ]
 }
