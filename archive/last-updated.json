@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T11:48:56.386Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T12:39:33.526Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-08",
-  "lastCheckedAt": "2026-12-08T11:48:56.386Z",
+  "checkedDate": "2026-12-09",
+  "lastCheckedAt": "2026-12-09T12:39:33.526Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-08T11:48:56.386Z",
+  "contentUpdatedAt": "2026-12-09T12:39:33.526Z",
   "status": "updated",
-  "fingerprint": "4f54ebef751c4cf4771a3b0983ffe8a71e972c56d9b13689b3780cb0d4256de1",
-  "newItems": 12,
+  "fingerprint": "6def222c256aafaf01a4153bb956ec6870a51501aff92b8d7b5c7cb76c9909a8",
+  "newItems": 9,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -482,6 +482,15 @@
     "小摩jpmus加速布局ai智能体支付传正与多家ai巨头洽谈信用卡整合全球市场财经",
     "摩根大通据悉与ai公司洽谈将个人智能体接入银行卡支付",
     "jpmorganchase拟打通ai代理与chase信用卡直接支付",
-    "ai代理参与盗取737793张支付卡港台发卡行也在名单上"
+    "ai代理参与盗取737793张支付卡港台发卡行也在名单上",
+    "aciworldwidelaunchesagenticcommercesuiteforaipurchases",
+    "蚂蚁灵光app接入支付宝ai付对话即可完成下单支付",
+    "starlingbankmakesagenticpaymentsavailableinitsapplettingstarlingassistantsendmoneybyvoice",
+    "starlingbankmakesagenticpaymentsliveinapp",
+    "aciworldwidelaunchesaciagenticcommercetohelpmerchantscapturetheaishoppingopportunity",
+    "smartbank推出日本首张ai智能体支付专用预付卡",
+    "threddceosaysagenticcommercehasademandadvantageandapaymentsproblem",
+    "visatrackstheriseofaipoweredentrepreneurship",
+    "smartbank在日本上线ai支付专用预付卡onebankaicard"
   ]
 }
