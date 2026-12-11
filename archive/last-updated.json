@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T15:18:54.387Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T16:18:30.148Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-10",
-  "lastCheckedAt": "2026-12-10T15:18:54.387Z",
+  "checkedDate": "2026-12-12",
+  "lastCheckedAt": "2026-12-11T16:18:30.148Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-10T15:18:54.387Z",
+  "contentUpdatedAt": "2026-12-11T16:18:30.148Z",
   "status": "updated",
-  "fingerprint": "e9e326c14d1c873780505fbd3c7efa810121178b591ee89fd8e22630fea94673",
-  "newItems": 12,
+  "fingerprint": "e52247eb1112d1d06557aba6e26a2e088a3b6141fd0264917027484ffa9e0508",
+  "newItems": 7,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -503,6 +503,13 @@
     "visa与万事达卡重仓ai与下一代支付安全",
     "visavopenscardprogramstoaiagentpayments",
     "maspaynowgen2agenticpaymentstreasuryguide",
-    "链上ai支付被高估了吗真正需求或在企业资金管理"
+    "链上ai支付被高估了吗真正需求或在企业资金管理",
+    "amexwhytrustwillmakeorbreakagenticcommerce",
+    "ingtointroduceaipaymentsnextyearretailheadabaysays",
+    "wheneveryshopperhasanadvocatetheoverlookedopportunityinagenticcommerce",
+    "epijoinsfidoallianceonagenticpayments",
+    "awsagentcorepayments支持智能体商务stripepaypal与amazonpay首批接入",
+    "aciworldwideaciwlaunchesagenticcommerceasfairvaluequestionsreturn",
+    "币安支付推出链上解决方案一站接入加密货币入金链上支付与智能体支付服务"
   ]
 }
