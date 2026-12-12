@@ -1,17 +1,19 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-11T16:18:30.148Z",
+  "generatedAt": "2026-12-12T15:32:11.846Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
   "checkedDate": "2026-12-12",
-  "lastCheckedAt": "2026-12-11T16:18:30.148Z",
-  "sourceErrors": [],
+  "lastCheckedAt": "2026-12-12T15:32:11.846Z",
+  "sourceErrors": [
+    "支付厂商: HTTP 429"
+  ],
   "error": null,
-  "contentUpdatedAt": "2026-12-11T16:18:30.148Z",
+  "contentUpdatedAt": "2026-12-12T15:32:11.846Z",
   "status": "updated",
-  "fingerprint": "e52247eb1112d1d06557aba6e26a2e088a3b6141fd0264917027484ffa9e0508",
+  "fingerprint": "5232e775062a0fe90546db61d55af9d013e30a21e60b74ece6428a7a2ef083bc",
   "newItems": 7,
-  "successfulSources": 4,
+  "successfulSources": 3,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
     "bestcryptotoinvestinoctober2026xrphits139maipaymentsasapeings00007presalesells496mtokens",
@@ -510,6 +512,13 @@
     "epijoinsfidoallianceonagenticpayments",
     "awsagentcorepayments支持智能体商务stripepaypal与amazonpay首批接入",
     "aciworldwideaciwlaunchesagenticcommerceasfairvaluequestionsreturn",
-    "币安支付推出链上解决方案一站接入加密货币入金链上支付与智能体支付服务"
+    "币安支付推出链上解决方案一站接入加密货币入金链上支付与智能体支付服务",
+    "chainalysis收购以色列隐秘初创公司genlabs交易估值约1亿美元旨在追踪ai智能体支付",
+    "fifthavenuetheagenticcommercehack",
+    "ai智能体2026年走向主流但加密货币应用主要局限于小额支付2027年或仍将如此",
+    "talktomyagentsmallwinsforagenticcommerce",
+    "lithiclaunchesstrataforaiagentpaymentswithvisa",
+    "支付宝发布ai钱包和tokenpay其ai支付已支持95的通用智能体框架",
+    "千问新款ai眼镜保密式展出将加入虹膜支付能力定价或低于s1"
   ]
 }
