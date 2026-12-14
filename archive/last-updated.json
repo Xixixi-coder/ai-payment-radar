@@ -1,19 +1,17 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T15:32:11.846Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T15:36:01.649Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-12",
-  "lastCheckedAt": "2026-12-12T15:32:11.846Z",
-  "sourceErrors": [
-    "支付厂商: HTTP 429"
-  ],
+  "checkedDate": "2026-12-14",
+  "lastCheckedAt": "2026-12-14T15:36:01.649Z",
+  "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-12T15:32:11.846Z",
+  "contentUpdatedAt": "2026-12-14T15:36:01.649Z",
   "status": "updated",
-  "fingerprint": "5232e775062a0fe90546db61d55af9d013e30a21e60b74ece6428a7a2ef083bc",
-  "newItems": 7,
-  "successfulSources": 3,
+  "fingerprint": "622d8e428277f5dab8600502eec5c9bd1ab4a70015c8c9256a78eb4e6566dc4c",
+  "newItems": 9,
+  "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
     "bestcryptotoinvestinoctober2026xrphits139maipaymentsasapeings00007presalesells496mtokens",
@@ -519,6 +517,15 @@
     "talktomyagentsmallwinsforagenticcommerce",
     "lithiclaunchesstrataforaiagentpaymentswithvisa",
     "支付宝发布ai钱包和tokenpay其ai支付已支持95的通用智能体框架",
-    "千问新款ai眼镜保密式展出将加入虹膜支付能力定价或低于s1"
+    "千问新款ai眼镜保密式展出将加入虹膜支付能力定价或低于s1",
+    "融资周报ai搜索公司exa完成5亿美元d轮融资chainalysis收购ai智能体支付公司genlabs",
+    "agenticcommercegetsneutralrailstotransact12142026",
+    "emiratesnbdintroducesagenticcommerceandpaymentpasskeysintheuae",
+    "emiratesnbdfirstbankinregiontolaunchagenticcommercecapabilitiespaymentpasskeys",
+    "whatmustbanksresolvebeforescalingagenticpayments",
+    "网联推动网络支付向新向优发展落实人工智能行动",
+    "aihelpscriminalsscalepaymentfraudasthirdpartyattacksrisevisasays",
+    "retailerssplitoverthefutureofagenticcommerce",
+    "ai支付比特币前景与coinbase数据分析新闻资讯"
   ]
 }
