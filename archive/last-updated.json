@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T06:28:41.516Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T06:06:14.104Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-18",
-  "lastCheckedAt": "2026-12-18T06:28:41.516Z",
+  "checkedDate": "2026-12-19",
+  "lastCheckedAt": "2026-12-19T06:06:14.104Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-18T06:28:41.516Z",
+  "contentUpdatedAt": "2026-12-19T06:06:14.104Z",
   "status": "updated",
-  "fingerprint": "7b09561c10247403fbf95752600476d20776f1e9e48228703913c31bb587895f",
-  "newItems": 9,
+  "fingerprint": "3280c9d73e2898646a302998397430b7d7ac0bec1b733cb20115e99b53eead94",
+  "newItems": 5,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -567,6 +567,11 @@
     "中国支付清算协会运用ai技术提升支付适老化水平",
     "unpackedthecartabandonmentcrisisandhowagenticcommercehelpssolveit",
     "theriseofagenticcommercewhenmachinesbecomebuyers",
-    "ai给我买这个kakaonaver将支付功能植入ai助手"
+    "ai给我买这个kakaonaver将支付功能植入ai助手",
+    "bookmyshowtapsagenticcommercewithmetasmuseintegrationinindia",
+    "pushbackagainstmetasmusehighlightsthatagenticcommercestillhassomemajortrustissues",
+    "americanexpressscaseyklyszeikoagenticcommerceisalreadyliveandtheaverageticketis240",
+    "securingagenticcommerceidentitytokenization",
+    "visapowershigherafterearningsbeatstockprimedforagenticpayments"
   ]
 }
