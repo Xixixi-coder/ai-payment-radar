@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T06:06:14.104Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T06:09:39.962Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-19",
-  "lastCheckedAt": "2026-12-19T06:06:14.104Z",
+  "checkedDate": "2026-12-20",
+  "lastCheckedAt": "2026-12-20T06:09:39.962Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-19T06:06:14.104Z",
+  "contentUpdatedAt": "2026-12-20T06:09:39.962Z",
   "status": "updated",
-  "fingerprint": "3280c9d73e2898646a302998397430b7d7ac0bec1b733cb20115e99b53eead94",
+  "fingerprint": "a42c8605ede620c09fca31c8d620000f599051938d1c9a4bfd3318904eac8530",
   "newItems": 5,
   "successfulSources": 4,
   "seenArticleKeys": [
@@ -572,6 +572,11 @@
     "pushbackagainstmetasmusehighlightsthatagenticcommercestillhassomemajortrustissues",
     "americanexpressscaseyklyszeikoagenticcommerceisalreadyliveandtheaverageticketis240",
     "securingagenticcommerceidentitytokenization",
-    "visapowershigherafterearningsbeatstockprimedforagenticpayments"
+    "visapowershigherafterearningsbeatstockprimedforagenticpayments",
+    "stripe测试ai代理购物分成机制分成比例最高达50",
+    "agenticaiandthefutureofb2bpayments",
+    "aipaymentsreach61ofhouseholdsinpncsamplewithchatgptleading",
+    "somethingoldsomethingnewwhy2027belongstoresponsiveagenticcommercebytimderosendec2026",
+    "mastercardreleasesagenticcommercesecurityframeworkfocusingonidentityandtokenizationoceanalt"
   ]
 }
