@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T06:09:39.962Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T07:09:53.045Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-20",
-  "lastCheckedAt": "2026-12-20T06:09:39.962Z",
+  "checkedDate": "2026-12-21",
+  "lastCheckedAt": "2026-12-21T07:09:53.045Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-20T06:09:39.962Z",
+  "contentUpdatedAt": "2026-12-21T07:09:53.045Z",
   "status": "updated",
-  "fingerprint": "a42c8605ede620c09fca31c8d620000f599051938d1c9a4bfd3318904eac8530",
-  "newItems": 5,
+  "fingerprint": "899aa684e53e5fd0ba96de8f04849574f1297bdc04a6ba524f249aa881ed3025",
+  "newItems": 2,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -577,6 +577,8 @@
     "agenticaiandthefutureofb2bpayments",
     "aipaymentsreach61ofhouseholdsinpncsamplewithchatgptleading",
     "somethingoldsomethingnewwhy2027belongstoresponsiveagenticcommercebytimderosendec2026",
-    "mastercardreleasesagenticcommercesecurityframeworkfocusingonidentityandtokenizationoceanalt"
+    "mastercardreleasesagenticcommercesecurityframeworkfocusingonidentityandtokenizationoceanalt",
+    "1agenticpaymentsinfrastructure",
+    "ai代理支付升温银行交易控制权与责任边界受关注"
   ]
 }
