@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T07:29:42.574Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T07:08:42.707Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-22",
-  "lastCheckedAt": "2026-12-22T07:29:42.574Z",
+  "checkedDate": "2026-12-23",
+  "lastCheckedAt": "2026-12-23T07:08:42.707Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-22T07:29:42.574Z",
+  "contentUpdatedAt": "2026-12-23T07:08:42.707Z",
   "status": "updated",
-  "fingerprint": "22190279be3715a525f59d2f66997271e4989b65f1a05e63bcfbe4f9c4b31165",
+  "fingerprint": "64166f3b93d44b939c2b98351a60ab51a6969f2dfb7cdbea7f3640d06b223a4b",
   "newItems": 12,
   "successfulSources": 4,
   "seenArticleKeys": [
@@ -591,6 +591,18 @@
     "韩国信用卡业拟成立联合工作组统一ai智能体支付规则",
     "中国银联正式启动智能体支付开放合作计划安全筑基开放赋能共建智能互联新生态",
     "中国银联启动智能体支付开放合作计划apop进入商业落地",
-    "中国银联启动智能体支付开放合作计划apop框架进入商业落地阶段"
+    "中国银联启动智能体支付开放合作计划apop框架进入商业落地阶段",
+    "optimizingretaildatafeedrefreshratesforagenticcommerce",
+    "跨境支付的全局调度员寻汇发布paymentagent",
+    "twinselectscheckoutcomtosupportagenticpaymentsineurope",
+    "howcashfreeandlittlarebringingagenticpaymentstoindianhouseholds",
+    "smartbank披露ai智能体预付卡运行情况超半数经支付钱包完成",
+    "2026年ai新主线浮现ai代理从开发协作走向加密支付",
+    "cardanotargetsaipaymentswithtoolsforagentstopayinada",
+    "smartbank披露ai预付卡初期使用情况支付更便捷认证与追踪仍存难点",
+    "agenticcommercemovestoproductionascheckoutcombackstwin",
+    "agenticcommercebengaluruhowthebestconsumerbrandsputaitowork",
+    "bitrueai交易机器人推出gptada主题挑战赛新用户最高领1000usdt机器人手续费直降667",
+    "支付巨头的新战场从管理资金到管理ai生产力"
   ]
 }
