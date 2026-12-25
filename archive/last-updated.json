@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T07:20:31.193Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T07:37:19.312Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-24",
-  "lastCheckedAt": "2026-12-24T07:20:31.193Z",
+  "checkedDate": "2026-12-25",
+  "lastCheckedAt": "2026-12-25T07:37:19.312Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-24T07:20:31.193Z",
+  "contentUpdatedAt": "2026-12-25T07:37:19.312Z",
   "status": "updated",
-  "fingerprint": "ca15f5322ed29baf384f4545fb3450997c19b07efd4834dd300ed0cbd3efb4a3",
-  "newItems": 7,
+  "fingerprint": "cc3def70e4772be819d29424cc5ee77ec39fc5164d1563eb327c866e49485ee5",
+  "newItems": 4,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -610,6 +610,10 @@
     "deeplumendemonstratessecuredagenticcommerceinhongkongretailenabledbyvisaintelligentcommercetheb2aeconomyinaction",
     "agenticcommerceisheretostaysohowcanmerchantsgetagentready",
     "smartbank披露ai智能体预付卡支付运行情况",
-    "jcb与谷歌云合作拟验证ai智能体交易的用户意图"
+    "jcb与谷歌云合作拟验证ai智能体交易的用户意图",
+    "aiagentsandstablecoinpaymentsthenextevolutionofdigitalfinance",
+    "ai支付时代重新争夺用户入口工行试水支付隔离卡能带来哪些收益",
+    "metasmuseintegrationpositionsshopifyshopoveramazoninagenticcommerceinfrastructure",
+    "bankthinkthereisahugechargebackproblemloomingoveragenticpayments"
   ]
 }
