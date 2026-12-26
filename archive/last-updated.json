@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T07:37:19.312Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T07:11:45.151Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-25",
-  "lastCheckedAt": "2026-12-25T07:37:19.312Z",
+  "checkedDate": "2026-12-26",
+  "lastCheckedAt": "2026-12-26T07:11:45.151Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-25T07:37:19.312Z",
+  "contentUpdatedAt": "2026-12-26T07:11:45.151Z",
   "status": "updated",
-  "fingerprint": "cc3def70e4772be819d29424cc5ee77ec39fc5164d1563eb327c866e49485ee5",
-  "newItems": 4,
+  "fingerprint": "4f82e8ae33f9e16a665f3e9d09ff442ec2ab6001da668e44e6fdb5f364b12ce7",
+  "newItems": 5,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -614,6 +614,11 @@
     "aiagentsandstablecoinpaymentsthenextevolutionofdigitalfinance",
     "ai支付时代重新争夺用户入口工行试水支付隔离卡能带来哪些收益",
     "metasmuseintegrationpositionsshopifyshopoveramazoninagenticcommerceinfrastructure",
-    "bankthinkthereisahugechargebackproblemloomingoveragenticpayments"
+    "bankthinkthereisahugechargebackproblemloomingoveragenticpayments",
+    "京东pc端上线语音支付ai选好商品后说句话付款钱还是你自己点头",
+    "tenpaygo上线ai扫码点餐覆盖数十万餐饮店",
+    "点餐码会说外语了tenpaygo联合收钱吧推出ai扫码点餐huachenggzcmccom",
+    "一张点餐码变身ai外语服务员tenpaygo联合收钱吧升级来华服务让数十万餐饮店拥有ai服务员标题",
+    "tenpaygo联合收钱吧落地ai扫码点餐已覆盖全国合作餐饮门店"
   ]
 }
