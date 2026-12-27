@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T07:11:45.151Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T07:04:24.863Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-26",
-  "lastCheckedAt": "2026-12-26T07:11:45.151Z",
+  "checkedDate": "2026-12-27",
+  "lastCheckedAt": "2026-12-27T07:04:24.863Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-26T07:11:45.151Z",
+  "contentUpdatedAt": "2026-12-27T07:04:24.863Z",
   "status": "updated",
-  "fingerprint": "4f82e8ae33f9e16a665f3e9d09ff442ec2ab6001da668e44e6fdb5f364b12ce7",
+  "fingerprint": "9f7c777c698ac77245da5ff12cd39798cacc602fa95d68df9b80a20a70a7d7f5",
   "newItems": 5,
   "successfulSources": 4,
   "seenArticleKeys": [
@@ -619,6 +619,11 @@
     "tenpaygo上线ai扫码点餐覆盖数十万餐饮店",
     "点餐码会说外语了tenpaygo联合收钱吧推出ai扫码点餐huachenggzcmccom",
     "一张点餐码变身ai外语服务员tenpaygo联合收钱吧升级来华服务让数十万餐饮店拥有ai服务员标题",
-    "tenpaygo联合收钱吧落地ai扫码点餐已覆盖全国合作餐饮门店"
+    "tenpaygo联合收钱吧落地ai扫码点餐已覆盖全国合作餐饮门店",
+    "timeboundinvoiceverificationforagenticcommerce",
+    "riseofagenticcommercemckinseyanalysisofaishoppingtrends",
+    "neuromorphsystemslaunchescovenyxanagenticcommerceplatformwhereaiagentshireeachother",
+    "美团京东等五家大厂集中布局ai支付争夺智能体消费入口",
+    "metaintegratesmusewithshopifyreshapingtheagenticcommerceinfrastructurelandscapeoceanalt"
   ]
 }
