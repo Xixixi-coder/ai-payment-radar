@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T07:04:24.863Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T07:59:19.621Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-27",
-  "lastCheckedAt": "2026-12-27T07:04:24.863Z",
+  "checkedDate": "2026-12-28",
+  "lastCheckedAt": "2026-12-28T07:59:19.621Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-27T07:04:24.863Z",
+  "contentUpdatedAt": "2026-12-28T07:59:19.621Z",
   "status": "updated",
-  "fingerprint": "9f7c777c698ac77245da5ff12cd39798cacc602fa95d68df9b80a20a70a7d7f5",
+  "fingerprint": "511b8c8b3fd7ff83df4cf48bf5ce40d16db5dba863c25ca186ea3364f7089a4d",
   "newItems": 5,
   "successfulSources": 4,
   "seenArticleKeys": [
@@ -624,6 +624,11 @@
     "riseofagenticcommercemckinseyanalysisofaishoppingtrends",
     "neuromorphsystemslaunchescovenyxanagenticcommerceplatformwhereaiagentshireeachother",
     "美团京东等五家大厂集中布局ai支付争夺智能体消费入口",
-    "metaintegratesmusewithshopifyreshapingtheagenticcommerceinfrastructurelandscapeoceanalt"
+    "metaintegratesmusewithshopifyreshapingtheagenticcommerceinfrastructurelandscapeoceanalt",
+    "这一周银联启动智能体支付计划央行发布支付新规一堆支付系统被攻击",
+    "whatsnextinretailtechfor2027architectingtheinvisibleaiandagenticcommercecoreacrossapac",
+    "超50家中国支付公司遭ai黑客攻击",
+    "stablecoinsaipaymentscouldputfinancialinstitutionsdepositsatriskin2027",
+    "黑客借ai攻击多家支付机构结算账户"
   ]
 }
