@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T08:11:53.011Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:50:16.214Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-29",
-  "lastCheckedAt": "2026-12-29T08:11:53.011Z",
+  "checkedDate": "2026-12-30",
+  "lastCheckedAt": "2026-12-30T07:50:16.214Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-29T08:11:53.011Z",
+  "contentUpdatedAt": "2026-12-30T07:50:16.214Z",
   "status": "updated",
-  "fingerprint": "0a3080673f69ad73e618db9061472c8867562191208b6fac7a280834e9fa06bf",
+  "fingerprint": "8fdb281a6b761d54543a75e36644d56c1b773e7ebb629d8febb15a891974ebb7",
   "newItems": 8,
   "successfulSources": 4,
   "seenArticleKeys": [
@@ -637,6 +637,14 @@
     "2026筑基之年ai替人下单智能体支付信任底座加速搭建",
     "中亚银行业面临ai支付跨境结算基础设施自主多重课题",
     "fromcardnetworkstoagenticcommerceupdatingthenasdaqctaglobaldigitalpaymentstmindex",
-    "agenticcommercewillbotstransactonchainin2027"
+    "agenticcommercewillbotstransactonchainin2027",
+    "京东pc端上线行业首个ai场景语音支付声纹核验完成付款",
+    "visa扩大亚太地区ai支付计划并试点稳定币跨境付款服务",
+    "hyundaimotorsecuritiesseeskakaopaygrowthinpaymentsaiandstablecoins",
+    "amazonexpandsagenticcommercewithinstinctpartnership",
+    "abbandmastercardintroduceazerbaijansfirstagenticshoppingandpaymentservicethroughainurandaikhan",
+    "周鸿祎对银企支付erp被ai攻击要予以反击",
+    "agenticcommercegetsneutralrailstotransact12152026",
+    "speedtakeslightningpaymentsfromglobalcommercetoaiagents"
   ]
 }
