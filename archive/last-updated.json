@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T07:50:16.214Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T07:54:04.206Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-30",
-  "lastCheckedAt": "2026-12-30T07:50:16.214Z",
+  "checkedDate": "2026-12-31",
+  "lastCheckedAt": "2026-12-31T07:54:04.206Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-30T07:50:16.214Z",
+  "contentUpdatedAt": "2026-12-31T07:54:04.206Z",
   "status": "updated",
-  "fingerprint": "8fdb281a6b761d54543a75e36644d56c1b773e7ebb629d8febb15a891974ebb7",
-  "newItems": 8,
+  "fingerprint": "61d76824c632fc9cb566e3a3803cbe41cea01b4283434d845be4eff10184f10d",
+  "newItems": 12,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -645,6 +645,18 @@
     "abbandmastercardintroduceazerbaijansfirstagenticshoppingandpaymentservicethroughainurandaikhan",
     "周鸿祎对银企支付erp被ai攻击要予以反击",
     "agenticcommercegetsneutralrailstotransact12152026",
-    "speedtakeslightningpaymentsfromglobalcommercetoaiagents"
+    "speedtakeslightningpaymentsfromglobalcommercetoaiagents",
+    "agenticpaymentsquantumsafecybersecurityclimatetechtoshapeinnovationlandscapein2027industryleaders",
+    "rtihaddscarrefourtoretailersoftheyearseriesforqrcodeseslsandagenticcommerceinitiatives",
+    "金证股份深化ai支付领域布局控股子公司入选中国银联首批智能体支付服务商",
+    "howagenticcommercecouldshakeoutin2027",
+    "southkoreascreditfinanceassociationpushestoformalizecardfirmsentryintostablecoinsandaipayments",
+    "creditfinanceassociationchairmanleedongcheolstablecoinsandaipaymentsasnewgrowthengines",
+    "信用金融协会会长李东哲以稳定币和ai支付作为新的增长动力",
+    "移动支付网早报1231清算协会回应银企直连账户事件韩国将测试智能体支付",
+    "agenticpaymentsliveactionsouthkoreas2027axshiftkagentverificationandfintechsecurityhardeningvideo",
+    "韩国信贷金融协会2026年拟建稳定币框架并测试ai代理支付",
+    "动嘴不动手京东ai语音支付实测",
+    "韩国拟于2027年一季度启动金融ai智能体试点涉支付"
   ]
 }
