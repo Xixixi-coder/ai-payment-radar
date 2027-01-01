@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T07:54:04.206Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:06:29.215Z",
   "source": "google-news-rss",
   "schemaVersion": 2,
-  "checkedDate": "2026-12-31",
-  "lastCheckedAt": "2026-12-31T07:54:04.206Z",
+  "checkedDate": "2027-01-01",
+  "lastCheckedAt": "2027-01-01T08:06:29.215Z",
   "sourceErrors": [],
   "error": null,
-  "contentUpdatedAt": "2026-12-31T07:54:04.206Z",
+  "contentUpdatedAt": "2027-01-01T08:06:29.215Z",
   "status": "updated",
-  "fingerprint": "61d76824c632fc9cb566e3a3803cbe41cea01b4283434d845be4eff10184f10d",
-  "newItems": 12,
+  "fingerprint": "4876b10623a7ede32e77482e78ed4db6ab4cccededcf8cecf8875260a6cf8468",
+  "newItems": 2,
   "successfulSources": 4,
   "seenArticleKeys": [
     "transcendingseotheriseofagenticcommerceoptimization",
@@ -657,6 +657,8 @@
     "agenticpaymentsliveactionsouthkoreas2027axshiftkagentverificationandfintechsecurityhardeningvideo",
     "韩国信贷金融协会2026年拟建稳定币框架并测试ai代理支付",
     "动嘴不动手京东ai语音支付实测",
-    "韩国拟于2027年一季度启动金融ai智能体试点涉支付"
+    "韩国拟于2027年一季度启动金融ai智能体试点涉支付",
+    "simontaylormorepeopleneedtofollowapersononagenticcommerce",
+    "韩国金融业推动ai代理支付共用基础设施建设拟制定kagent支付协议"
   ]
 }
